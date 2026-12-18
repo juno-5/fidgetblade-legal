@@ -1,0 +1,17 @@
+body { font-family: -apple-system, "Apple SD Gothic Neo", "Helvetica Neue", "Noto Sans KR", sans-serif; max-width: 720px; margin: 0 auto; padding: 16px 16px 60px; line-height: 1.75; color: #222; background: #fff; -webkit-text-size-adjust: 100%; word-break: keep-all; overflow-wrap: anywhere; }
+a { color: #1d4ed8; }
+h1 { font-size: 22px; line-height: 1.4; margin: 18px 0 6px; }
+h2 { font-size: 17px; margin-top: 30px; }
+.lang { display: flex; justify-content: flex-end; gap: 6px; font-size: 14px; font-weight: 600; }
+.lang a { text-decoration: none; padding: 2px 8px; border: 1px solid #ccd; border-radius: 6px; }
+.meta { color: #666; font-size: 13px; }
+li { margin: 4px 0; }
+.wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+table { border-collapse: collapse; width: 100%; min-width: 560px; font-size: 14px; }
+td, th { border: 1px solid #ddd; padding: 6px 8px; text-align: left; vertical-align: top; }
+th { background: #f5f6f8; }
+dt { font-weight: 700; margin-top: 18px; }
+dd { margin: 4px 0 0; }
+.mail { display: inline-block; margin: 8px 0 4px; padding: 10px 16px; border-radius: 10px; background: #152556; color: #fff; text-decoration: none; font-weight: 600; }
+hr { border: 0; border-top: 1px solid #ddd; margin: 44px 0 8px; }
+.foot { color: #777; font-size: 13px; margin-top: 30px; }
